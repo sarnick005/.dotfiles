@@ -1,0 +1,9 @@
+*.bak
+*.swp
+*.tmp
+*~
+.env
+.env.*
+*.pem
+*.key
+secrets/
